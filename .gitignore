@@ -1,0 +1,14 @@
+.venv/
+venv/
+env/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*$py.class
+.env
+vectorstore/
+archive/
+*.log
+tests/.test-index-*/
+.DS_Store
+Thumbs.db
