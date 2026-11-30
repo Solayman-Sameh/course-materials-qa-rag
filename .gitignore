@@ -9,6 +9,6 @@ __pycache__/
 vectorstore/
 archive/
 *.log
-tests/.test-index-*/
+src/tests/.test-index-*/
 .DS_Store
 Thumbs.db

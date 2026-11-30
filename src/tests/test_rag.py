@@ -42,7 +42,7 @@ class RAGTests(unittest.TestCase):
         self.assertEqual(matches[0][0].metadata["course"], COURSES["robotics"])
 
     def test_persistence(self):
-        path = ROOT / "tests" / (".test-index-" + uuid.uuid4().hex)
+        path = ROOT / "src" / "tests" / (".test-index-" + uuid.uuid4().hex)
         path.mkdir()
         try:
             self.store.save(path, "test")
